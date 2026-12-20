@@ -1,0 +1,57 @@
+{
+  "formatVersion": 1,
+  "passTypeIdentifier": "PASS_TYPE_IDENTIFIER",
+  "teamIdentifier": "TEAM_IDENTIFIER",
+  "serialNumber": "shc-2026-sec11-rowZ-seat15",
+  "organizationName": "Seattle Holiday Classic Keepsake",
+  "description": "Seattle Holiday Classic 2026 keepsake pass (not valid for entry)",
+  "logoText": "Seattle Holiday Classic: SU v WSU, UW v BU",
+  "preferredStyleSchemes": ["posterEventTicket", "eventTicket"],
+  "backgroundColor": "rgb(84, 61, 38)",
+  "foregroundColor": "rgb(255, 255, 255)",
+  "labelColor": "rgb(214, 192, 160)",
+  "relevantDate": "2026-12-19T16:30:00-08:00",
+  "expirationDate": "2026-12-20T03:00:00-08:00",
+  "voided": false,
+  "locations": [
+    { "latitude": 47.6221, "longitude": -122.3540, "relevantText": "Climate Pledge Arena" }
+  ],
+  "eventTicket": {
+    "headerFields": [
+      {
+        "key": "when",
+        "label": "DEC 19",
+        "value": "2026-12-19T16:30:00-08:00",
+        "timeStyle": "PKDateStyleShort",
+        "dateStyle": "PKDateStyleNone",
+        "textAlignment": "PKTextAlignmentRight"
+      }
+    ],
+    "primaryFields": [],
+    "secondaryFields": [
+      { "key": "gate", "label": "", "value": "MAIN CON, LL2" },
+      { "key": "sec", "label": "Sec", "value": "11", "textAlignment": "PKTextAlignmentCenter" },
+      { "key": "row", "label": "Row", "value": "Z", "textAlignment": "PKTextAlignmentCenter" },
+      { "key": "seat", "label": "Seat", "value": "15", "textAlignment": "PKTextAlignmentRight" }
+    ],
+    "auxiliaryFields": [
+      { "key": "offer", "label": "Holiday Offer: 50% Off", "value": "Climate Pledge Arena" },
+      { "key": "kind", "label": "", "value": "Keepsake", "textAlignment": "PKTextAlignmentRight" }
+    ],
+    "backFields": [
+      { "key": "event", "label": "Event", "value": "Seattle Holiday Classic 2026 (inaugural)" },
+      { "key": "games", "label": "Doubleheader", "value": "Washington State vs. Seattle U\nWashington vs. Baylor" },
+      { "key": "venue", "label": "Venue", "value": "Climate Pledge Arena, Seattle, WA" },
+      { "key": "date", "label": "Date", "value": "Saturday, December 19, 2026, 4:30 PM" },
+      { "key": "seatinfo", "label": "Seat", "value": "Section 11, Row Z, Seat 15 (Main Concourse, LL2)" },
+      { "key": "notice", "label": "Notice", "value": "Commemorative keepsake pass. Not a ticket and not valid for entry." }
+    ]
+  },
+  "semantics": {
+    "eventType": "PKEventTypeSports",
+    "eventName": "Seattle Holiday Classic 2026",
+    "venueName": "Climate Pledge Arena",
+    "eventStartDate": "2026-12-19T16:30:00-08:00",
+    "seats": [ { "seatSection": "11", "seatRow": "Z", "seatNumber": "15" } ]
+  }
+}
