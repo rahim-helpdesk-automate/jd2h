@@ -1,0 +1,4 @@
+build/
+*.pkpass
+*.pem
+*.p12
